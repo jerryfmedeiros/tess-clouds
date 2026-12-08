@@ -7,7 +7,7 @@ flagged when its sd_brunt lies beyond the upper Tukey fence of the network distr
 photometer with a baseline that the sensor and position checks keep, qc_ir.excluded_ids). That set, with_baseline(),
 is the photometers the cloud record covers; the satellite scoring and the tables read it.
 
-This flag was added after the first satellite scoring (Sect. 3.5 of the paper), where the pattern was seen, so
+This flag was added after the first satellite scoring (Sect. 3.5 and Appendix A of the paper), where the pattern was seen, so
 scores are reported with and without the flagged photometers.
 
 Writes results/qc_baseline.csv (id, sd_brunt, fence, weak), one row per photometer of the record.

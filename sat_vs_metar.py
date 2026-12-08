@@ -8,7 +8,7 @@ on boxes, view angle and timing applies) whose time falls in the report's 30-min
 if any matched row is cloudy, clear if all are clear, otherwise partial. METAR state: clear (CLR, SKC, NCD) or
 cloudy (BKN, OVC, VV). Reports with both states clear or cloudy, snow-free (ERA5-Land snow depth <= SNOW_M) and not at
 a mountain site (sat_score.MOUNTAIN or 1500 m and above on the terrain model, data/elevation.csv, as sat_score.py
---dem and the paper's Table 4; the archive header elevations of the frozen rule would keep the two Jackson Hole
+--dem and the paper's Table 5; the archive header elevations of the frozen rule would keep the two Jackson Hole
 photometers, at 2125 and 1874 m, in the GOES row), are scored three ways on the same reports:
   satellite vs METAR       the satellite mask taken as a classifier of METAR
   classifier vs METAR      and classifier vs satellite

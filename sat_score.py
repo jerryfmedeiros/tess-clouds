@@ -1,5 +1,5 @@
 """sat_score.py — the frozen classifier against the satellite cloud masks (frozen before the satellite
-scoring on 2026-10-30; Sect. 3.5 of the paper). Nothing here is tuned: the thresholds are read from
+scoring on 2026-10-30; Sect. 3.5 and Appendix A of the paper). Nothing here is tuned: the thresholds are read from
 data/frozen_thresholds.csv (the frozen copy of row "all" of results/classify_metar_thresholds.csv, which
 classify_metar.py refits on every run) and checked against the frozen values.
 

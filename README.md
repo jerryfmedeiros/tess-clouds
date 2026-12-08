@@ -71,16 +71,17 @@ Stage 4, the analysis, in the order of `verify.py --list`:
 | Target | Paper |
 |---|---|
 | features, qc_ir, qc_baseline, die_air, audit_country, baseline_explore | Sect. 2.1, 2.2, 3.1, 4.1, Table 1 |
-| metar_labels, classify_metar, breakdown_metar | Sect. 2.4, 4.1, 4.3, Table 3, Fig. 2, Fig. 4 |
-| sat_score, sat_score_dem, sat_sensitivity | Sect. 4.2, Table 4, Fig. 3 |
-| sat_vs_metar | Sect. 4.2, Table 5 |
+| metar_labels, classify_metar, breakdown_metar | Sect. 2.4, 4.1, 4.3, Table 4, Fig. 2, Fig. 4 |
+| sat_score, sat_score_dem, sat_sensitivity | Sect. 4.2, Table 5, Fig. 3 |
+| sat_vs_metar | Sect. 4.6, Table 6 |
 | cloud_record | the released record (Sect. 5.2) |
-| nsb_selection, cloud_base | Sect. 4.5, 4.3 |
+| nsb_selection | Sect. 4.5 |
+| cloud_base | not in the paper: a cloud-base regression from the ceilometer heights, cut from the manuscript; kept as a target with its fixed design |
 | mountain_baseline, mountain_network, mountain_below, cloud_top, viirs_why | Sect. 4.4 |
-| tables, fig_roc, fig_breakdown, fig_example_night, fig_sat_sites | Tables 2-5, Figs. 1-4 |
+| tables, fig_roc, fig_breakdown, fig_example_night, fig_sat_sites | Tables 2 and 4-6, Figs. 1-4 (Table 3, the list of comparison methods, holds no results) |
 
 The classifier and the satellite matching rules were fixed before the satellite scoring:
-`data/frozen_thresholds.csv` (2026-10-30). What was added afterwards is listed in Sect. 3.5 of the paper and in the docstring
+`data/frozen_thresholds.csv` (2026-10-30). What was added afterwards is listed in Appendix A of the paper and in the docstring
 of each script. Scripts that read the raw archive or the raw granules, or call a web service, are not targets
 (`terrain_boxes.py` and `cloud_top.py --ref` among them); `verify.py` names them and `run_all.py --raw` runs them.
 
@@ -89,7 +90,7 @@ of each script. Scripts that read the raw archive or the raw granules, or call a
 TESS-W readings: STARS4ALL network archive, ODbL 1.0; the derived data here are released under the same licence.
 METAR: Iowa Environmental Mesonet (public domain). ERA5 and ERA5-Land: Copernicus Climate Change Service, CC BY 4.0
 ("The results contain modified Copernicus Climate Change Service information 2026"). GOES: NOAA open data. Meteosat:
-EUMETSAT Data Store. VIIRS and ASTER: NASA. Code: MIT licence (`LICENSE`).
+EUMETSAT Data Store, CC BY 4.0 ("The results contain modified EUMETSAT Meteosat products 2026"). VIIRS and ASTER: NASA. Code: MIT licence (`LICENSE`).
 
 The STARS4ALL device histories that `audit_devices.py` cross-checks (name and MAC history lists) are not
 redistributed; they are available from STARS4ALL on request. Their result, `results/audit_devices.csv`, is shipped,

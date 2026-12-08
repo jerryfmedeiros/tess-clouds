@@ -41,8 +41,8 @@ METHODS = [("two_test", "Two-test classifier"), ("z_brunt", "Clear-sky baseline,
            ("vis15", "Brightness range over 15~min"), ("dashboard", r"Network dashboard (cloudy if $\Delta T < 15$~K)"),
            ("alarcon", r"\citet{Alarcon2021NaturalMinimum} (clear if $\Delta T > 54.5$~K)"), ("always_clear", "Always clear")]
 REFS = [("goes", "GOES ABI", "Americas"), ("msg", "Meteosat", "Europe, Africa"), ("viirs", "VIIRS NOAA-20", "global")]
-SHORT = {"goes": "GOES ABI", "msg": "Meteosat", "viirs": "VIIRS"}      # Tables 4 and 5 (NOAA-20 is stated in Table 2)
-# Table 3 groups, a rule and a named header row before each (BA order within each)
+SHORT = {"goes": "GOES ABI", "msg": "Meteosat", "viirs": "VIIRS"}      # Tables 5 and 6 (NOAA-20 is stated in Table 2)
+# Table 4 groups, a rule and a named header row before each (BA order within each)
 GROUP_START = {"z_brunt": "Sky temperature level", "s5_excess": "Sky temperature variability",
                "vis15": "Sky brightness", "dashboard": "Fixed rules"}
 # Flagged photometer, unflagged photometer at the same coordinates (Quebec; weak-baseline flag)

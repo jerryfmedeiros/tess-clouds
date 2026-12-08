@@ -1,6 +1,6 @@
 """fig_roc.py — ROC curves of the spectral scores against automated METAR (the baseline residual, die minus sky, the
 raw sky temperature), with the operating points of the two-test classifier, the network dashboard rule and the
-Alarcon et al. 2021 cut. The variability and brightness scores are in Table 3 only.
+Alarcon et al. 2021 cut. The variability and brightness scores are in Table 4 only.
 
 Reports and scores from data/metar/scored.csv.gz (classify_metar.py): clear (CLR, SKC, NCD) against cloudy (BKN, OVC,
 VV), the reports classify_metar.py scores (NSC and CAVOK, which do not say the sky is clear, are left out); a report
@@ -27,7 +27,7 @@ ROOT = Path(__file__).parent
 SCORED = ROOT / "data" / "metar" / "scored.csv.gz"
 OUT_PNG = ROOT / "figures" / "fig_roc.png"
 OUT_TXT = ROOT / "results" / "fig_roc.txt"
-CURVES = ("z_brunt", "neg_dT", "sky_med")             # the spectral scores; the others' AUCs are in Table 3
+CURVES = ("z_brunt", "neg_dT", "sky_med")             # the spectral scores; the others' AUCs are in Table 4
 POINTS = {"two_test": "Two-test classifier", "dashboard": "Dashboard rule", "alarcon": "Alarcon et al. (2021)"}
 
 
